@@ -11,7 +11,25 @@ const StackLayout = () => {
       <Stack.Screen 
         name='home/index'
         options={{
-          title: 'Home Screen',
+          title: 'Inicio',
+        }}
+      />
+      <Stack.Screen 
+        name='products/index'
+        options={{
+          title: 'Productos',
+        }}
+      />
+      <Stack.Screen 
+        name='profile/index'
+        options={{
+          title: 'Perfil',
+        }}
+      />
+      <Stack.Screen 
+        name='settings/index'
+        options={{
+          title: 'Ajustes',
         }}
       />
     </Stack>
