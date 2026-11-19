@@ -7,7 +7,14 @@ const StackLayout = () => {
           headerStyle: { backgroundColor: '#ffffff' },
           headerTransparent: false,
         }}
-    />
+    >
+      <Stack.Screen 
+        name='home/index'
+        options={{
+          title: 'Home Screen',
+        }}
+      />
+    </Stack>
   )
 }
 
