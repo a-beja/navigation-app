@@ -29,7 +29,13 @@ const RootLayout = () => {
   return (
     <>
       <StatusBar barStyle="dark-content" />
-      <Stack />
+      {/* To fix iOS stack bar due to the liquid glass style */}
+      <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: '#ffffff' },
+          headerTransparent: false,
+        }}
+      />
     </>
   );
 };
