@@ -1,10 +1,13 @@
-import { Text, View } from 'react-native';
+import { Stack } from 'expo-router';
 
 const StackLayout = () => {
   return (
-    <View>
-      <Text>StackLayout</Text>
-    </View>
+    <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: '#ffffff' },
+          headerTransparent: false,
+        }}
+    />
   )
 }
 
