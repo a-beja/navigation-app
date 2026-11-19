@@ -6,6 +6,13 @@ const StackLayout = () => {
         screenOptions={{
           headerStyle: { backgroundColor: '#ffffff' },
           headerTransparent: false,
+          // headerShown: false,
+          headerShadowVisible: false,
+          headerTitleAlign: 'center',
+          contentStyle: {
+            backgroundColor: 'white',
+          }
+
         }}
     >
       <Stack.Screen 
