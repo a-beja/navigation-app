@@ -2,6 +2,7 @@ import { useFonts } from "expo-font";
 import { Link, SplashScreen, Stack } from 'expo-router';
 import { cssInterop } from "nativewind";
 import { useEffect } from "react";
+import { StatusBar } from "react-native";
 import "./global.css";
 
 cssInterop(Link, { className: "style" });
@@ -25,7 +26,12 @@ const RootLayout = () => {
 
   if( !loaded && !error ) return null;
 
-  return <Stack/>;
+  return (
+    <>
+      <StatusBar barStyle="dark-content" />
+      <Stack />
+    </>
+  );
 };
 
 export default RootLayout;
