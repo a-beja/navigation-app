@@ -1,5 +1,5 @@
 import { useFonts } from "expo-font";
-import { Link, Slot, SplashScreen } from 'expo-router';
+import { Link, SplashScreen, Stack } from 'expo-router';
 import { cssInterop } from "nativewind";
 import { useEffect } from "react";
 import "./global.css";
@@ -25,7 +25,7 @@ const RootLayout = () => {
 
   if( !loaded && !error ) return null;
 
-  return <Slot/>;
+  return <Stack/>;
 };
 
 export default RootLayout;
