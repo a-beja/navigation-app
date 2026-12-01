@@ -34,6 +34,12 @@ const StackLayout = () => {
         }}
       />
       <Stack.Screen 
+        name='products/[id]'
+        options={{
+          title: 'Product',
+        }}
+      />
+      <Stack.Screen 
         name='settings/index'
         options={{
           title: 'Ajustes',
