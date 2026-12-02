@@ -16,7 +16,7 @@ const HomeScreen = () => {
         </CustomButton>
 
         <CustomButton 
-          onPress={ () => router.push('/tabs/(stack)/products')}
+          onPress={ () => router.push('/tabs/(stack)/profile')}
           className='mb-2'
           color='secondary'
         >
