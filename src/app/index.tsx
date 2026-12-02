@@ -3,7 +3,8 @@ import { Redirect } from 'expo-router';
 
 const App = () => {
 
-  return <Redirect href='/(stack)/home' />
+  // return <Redirect href='/(stack)/home' />
+  return <Redirect href='/tabs' />
 
   // return (
   //   <View className="flex-1 items-center justify-center bg-white">
