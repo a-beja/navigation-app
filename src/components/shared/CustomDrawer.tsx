@@ -1,4 +1,4 @@
-import { DrawerContentComponentProps, DrawerContentScrollView } from 'expo-router/build/layouts/Drawer.js';
+import { DrawerContentComponentProps, DrawerContentScrollView, DrawerItemsList } from 'expo-router/build/layouts/Drawer.js';
 import { Text, View } from 'react-native';
 
 const CustomDrawer = (props: DrawerContentComponentProps) => {
@@ -9,6 +9,8 @@ const CustomDrawer = (props: DrawerContentComponentProps) => {
             <Text className='text-primary font-work-black text-3xl'>AB</Text>
         </View>
       </View>
+
+      <DrawerItemsList {... props} />
     </DrawerContentScrollView>
   )
 }
