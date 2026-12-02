@@ -1,10 +1,8 @@
-import { Text, View } from 'react-native';
+import { Drawer } from 'expo-router/drawer';
 
 const DrawerLayout = () => {
   return (
-    <View>
-      <Text>DrawerLayout</Text>
-    </View>
+    <Drawer/>
   )
 }
 
