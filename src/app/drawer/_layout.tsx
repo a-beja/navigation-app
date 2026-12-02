@@ -1,9 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Drawer } from 'expo-router/drawer';
+import { Text } from 'react-native';
 
 const DrawerLayout = () => {
   return (
     <Drawer
+      drawerContent={() => <Text>Hola mundo</Text>}
       screenOptions={{
         overlayColor: 'rgba(0,0,0,0.4)',
         drawerActiveTintColor: 'indigo',
@@ -19,7 +21,11 @@ const DrawerLayout = () => {
           drawerLabel: 'User',
           title: 'User',
           drawerIcon: ({ color, size }) => (
-            <Ionicons name='person-circle-outline' size={size} color={color}/>
+            <Ionicons
+              name='person-circle-outline'
+              size={size}
+              color={typeof color === 'string' ? color : '#94a3b8'}
+            />
           )
         }}
       />
@@ -29,7 +35,11 @@ const DrawerLayout = () => {
           drawerLabel: 'Schedule',
           title: 'Schedule',
           drawerIcon: ({ color, size }) => (
-            <Ionicons name='calendar-outline' size={size} color={color}/>
+            <Ionicons
+              name='calendar-outline'
+              size={size}
+              color={typeof color === 'string' ? color : '#94a3b8'}
+            />
           )
         }}
       />
