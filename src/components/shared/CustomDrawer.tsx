@@ -10,7 +10,7 @@ const CustomDrawer = (props: DrawerContentComponentProps) => {
         </View>
       </View>
 
-      <DrawerItemList {... props} />
+      <DrawerItemList {...props} />
     </DrawerContentScrollView>
   )
 }
