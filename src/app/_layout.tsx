@@ -2,7 +2,7 @@ import { useFonts } from "expo-font";
 import { Link, Slot, SplashScreen } from 'expo-router';
 import { cssInterop } from "nativewind";
 import { useEffect } from "react";
-import { StatusBar } from "react-native";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "./global.css";
 
 cssInterop(Link, { className: "style" });
@@ -27,17 +27,9 @@ const RootLayout = () => {
   if( !loaded && !error ) return null;
 
   return (
-    <>
-      <StatusBar barStyle="dark-content" />
+    <GestureHandlerRootView style={{ flex: 1 }}>
       <Slot />
-      {/* To fix iOS stack bar due to the liquid glass style */}
-      {/* <Stack
-        screenOptions={{
-          headerStyle: { backgroundColor: '#ffffff' },
-          headerTransparent: false,
-        }}
-      /> */}
-    </>
+    </GestureHandlerRootView>
   );
 };
 

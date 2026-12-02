@@ -1,6 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
-import { Platform } from "react-native";
+import { Platform, Pressable } from "react-native";
 
 const TabsLayout = () => {
   return (
@@ -10,6 +10,12 @@ const TabsLayout = () => {
         tabBarInactiveTintColor: "#94a3b8",
         //         tabBarActiveBackgroundColor: "#422006",
         headerShown: false,
+        tabBarButton: ({ ref: _ref, ...props }) => (
+          <Pressable
+            {...props}
+            android_ripple={{ color: "transparent", borderless: true }}
+          />
+        ),
         tabBarStyle: {
           backgroundColor: "#111827",
           // borderTopColor: "#1f2937",
@@ -19,7 +25,7 @@ const TabsLayout = () => {
           paddingBottom: Platform.OS === "ios" ? 14 : 8,
           ...Platform.select({
             ios: {
-              shadowColor: "#000",
+              // shadowColor: "#000",
               shadowOffset: { width: 0, height: -4 },
               shadowOpacity: 0.18,
               shadowRadius: 12,

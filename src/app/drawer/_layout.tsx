@@ -1,0 +1,50 @@
+import CustomDrawer from '@/components/shared/CustomDrawer';
+import { Ionicons } from '@expo/vector-icons';
+import { Drawer } from 'expo-router/drawer';
+
+const DrawerLayout = () => {
+  return (
+    <Drawer
+      drawerContent={CustomDrawer}
+      screenOptions={{
+        overlayColor: 'rgba(0,0,0,0.4)',
+        drawerActiveTintColor: 'indigo',
+        headerShadowVisible: false,
+        sceneStyle: {
+          backgroundColor: 'white'
+        }
+      }}
+    >
+      <Drawer.Screen
+        name="user/index" // This is the name of the page and must match the url from root
+        options={{
+          drawerLabel: 'User',
+          title: 'User',
+          drawerIcon: ({ color, size }) => (
+            <Ionicons
+              name='person-circle-outline'
+              size={size}
+              color={typeof color === 'string' ? color : '#94a3b8'}
+            />
+          )
+        }}
+      />
+      <Drawer.Screen
+        name="schedule/index" // This is the name of the page and must match the url from root
+        options={{
+          drawerLabel: 'Schedule',
+          title: 'Schedule',
+          drawerIcon: ({ color, size }) => (
+            <Ionicons
+              name='calendar-outline'
+              size={size}
+              color={typeof color === 'string' ? color : '#94a3b8'}
+            />
+          )
+        }}
+      />
+    </Drawer>
+  )
+}
+
+export default DrawerLayout
