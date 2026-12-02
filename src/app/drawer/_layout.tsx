@@ -16,6 +16,20 @@ const DrawerLayout = () => {
       }}
     >
       <Drawer.Screen
+        name="tabs" // This is the name of the page and must match the url from root
+        options={{
+          drawerLabel: 'Tabs + Stack',
+          title: 'Tabs + Stack',
+          drawerIcon: ({ color, size }) => (
+            <Ionicons
+              name='person-circle-outline'
+              size={size}
+              color={typeof color === 'string' ? color : '#94a3b8'}
+            />
+          )
+        }}
+      />
+      <Drawer.Screen
         name="user/index" // This is the name of the page and must match the url from root
         options={{
           drawerLabel: 'User',
