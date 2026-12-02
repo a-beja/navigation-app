@@ -8,21 +8,21 @@ const TabsLayout = () => {
         name="(stack)"
         options={{
           title: 'Stack',
-          tabBarIcon: ({ color }) => <Ionicons size={28} name="person-outline"/>,
+          tabBarIcon: ({ color }) => <Ionicons size={28} name="person-outline" color={color}/>,
         }}
       />
       <Tabs.Screen
         name="home/index"
         options={{
           title: 'Home',
-          tabBarIcon: ({ color }) => <Ionicons size={28} name="home-outline"/>,
+          tabBarIcon: ({ color }) => <Ionicons size={28} name="home-outline" color={color}/>,
         }}
       />
       <Tabs.Screen
         name="favorites/index"
         options={{
           title: 'Favorites',
-          tabBarIcon: ({ color }) => <Ionicons size={28} name="star-outline"/>,
+          tabBarIcon: ({ color }) => <Ionicons size={28} name="star-outline" color={color}/>,
         }}
       />
     </Tabs>
