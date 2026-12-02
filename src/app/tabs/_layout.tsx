@@ -3,18 +3,18 @@ import { Tabs } from "expo-router";
 
 const TabsLayout = () => {
   return (
-    <Tabs screenOptions={{ tabBarActiveTintColor: 'purple' }}>
+    <Tabs screenOptions={{ tabBarActiveTintColor: 'purple', tabBarShowLabel: false }}>
       <Tabs.Screen
         name="home/index"
         options={{
-          title: 'Home Scre en',
+          title: 'Home',
           tabBarIcon: ({ color }) => <Ionicons size={28} name="home-outline"/>,
         }}
       />
       <Tabs.Screen
         name="favorites/index"
         options={{
-          title: 'Favorites Screen',
+          title: 'Favorites',
           tabBarIcon: ({ color }) => <Ionicons size={28} name="star-outline"/>,
         }}
       />

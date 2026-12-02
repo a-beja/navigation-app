@@ -1,6 +1,6 @@
 import { Link } from 'expo-router';
 import { FlatList, Text, View } from 'react-native';
-import { products } from '../../../../store/products.store';
+import { products } from '../../../../../store/products.store';
 
 const ProductsScreen = () => {
   return (
