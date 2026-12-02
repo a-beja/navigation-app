@@ -3,7 +3,7 @@ import { Tabs } from "expo-router";
 
 const TabsLayout = () => {
   return (
-    <Tabs screenOptions={{ tabBarActiveTintColor: 'purple', tabBarShowLabel: false }}>
+    <Tabs screenOptions={{ tabBarActiveTintColor: 'purple', tabBarShowLabel: false, headerShown: false }}>
       <Tabs.Screen
         name="(stack)"
         options={{
