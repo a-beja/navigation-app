@@ -40,6 +40,10 @@ const HomeScreen = () => {
             Productos
           </CustomButton>
         </Link>
+
+        <CustomButton>
+          Abrir Menu
+        </CustomButton>
         
         {/* <Link className='mb-5' href='/settings'> Ajustes{' '} </Link> */}
     </View>
