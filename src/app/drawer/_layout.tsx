@@ -10,6 +10,7 @@ const DrawerLayout = () => {
         overlayColor: 'rgba(0,0,0,0.4)',
         drawerActiveTintColor: 'indigo',
         headerShadowVisible: false,
+        headerShown: false,
         sceneStyle: {
           backgroundColor: 'white'
         }
