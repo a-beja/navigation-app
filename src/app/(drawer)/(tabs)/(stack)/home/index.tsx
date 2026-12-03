@@ -10,13 +10,13 @@ const HomeScreen = () => {
         <CustomButton 
           className='mb-2'
           color='primary' 
-          onPress={ () => router.push('/drawer/tabs/(stack)/products')} 
+          onPress={ () => router.push('/products')} 
         >
           Products
         </CustomButton>
 
         <CustomButton 
-          onPress={ () => router.push('/drawer/tabs/(stack)/profile')}
+          onPress={ () => router.push('/profile')}
           className='mb-2'
           color='secondary'
         >
@@ -24,14 +24,14 @@ const HomeScreen = () => {
         </CustomButton>
 
         <CustomButton 
-          onPress={ () => router.push('/drawer/tabs/(stack)/settings')}
+          onPress={ () => router.push('/settings')}
           className='mb-2'
           color='tertiary'
         >
           Ajustes
         </CustomButton>
 
-        <Link href="/drawer/tabs/(stack)/products" asChild>
+        <Link href="/products" asChild>
           <CustomButton 
             variant='text-only' 
             color='primary' 
