@@ -22,7 +22,7 @@ const DrawerLayout = () => {
           title: 'Tabs + Stack',
           drawerIcon: ({ color, size }) => (
             <Ionicons
-              name='person-circle-outline'
+              name='albums-outline'
               size={size}
               color={typeof color === 'string' ? color : '#94a3b8'}
             />
