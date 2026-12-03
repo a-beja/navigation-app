@@ -5,7 +5,7 @@ const App = () => {
 
   // return <Redirect href='/(stack)/home' />
   // return <Redirect href='(drawer)' />
-  return <Redirect href='/home' />
+  return <Redirect href='/(drawer)/(tabs)/(stack)/home' />
 
   // return (
   //   <View className="flex-1 items-center justify-center bg-white">
