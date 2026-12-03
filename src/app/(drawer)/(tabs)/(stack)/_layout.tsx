@@ -1,6 +1,16 @@
-import { Stack } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
+import { Stack, useNavigation } from 'expo-router';
+import { DrawerActions } from 'expo-router/build/react-navigation/index.js';
 
 const StackLayout = () => {
+
+  const navigation = useNavigation();
+
+  const onHeaderLeftClick = () => {
+    navigation.dispatch(DrawerActions.toggleDrawer());
+  }
+
+
   return (
     <Stack
         screenOptions={{
@@ -11,8 +21,10 @@ const StackLayout = () => {
           headerTitleAlign: 'center',
           contentStyle: {
             backgroundColor: 'white',
-          }
-
+          },
+          headerLeft: ({ tintColor, canGoBack }) => (
+            <Ionicons name="menu" size={ 20 } onPress={ onHeaderLeftClick } />
+          ),
         }}
     >
       <Stack.Screen 

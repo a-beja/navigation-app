@@ -3,6 +3,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { Drawer } from 'expo-router/drawer';
 
 const DrawerLayout = () => {
+
   return (
     <Drawer
       drawerContent={CustomDrawer}
