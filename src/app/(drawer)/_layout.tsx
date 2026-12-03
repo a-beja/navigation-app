@@ -3,6 +3,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { Drawer } from 'expo-router/drawer';
 
 const DrawerLayout = () => {
+
   return (
     <Drawer
       drawerContent={CustomDrawer}
@@ -10,7 +11,7 @@ const DrawerLayout = () => {
         overlayColor: 'rgba(0,0,0,0.4)',
         drawerActiveTintColor: 'indigo',
         headerShadowVisible: false,
-        headerShown: false,
+        // headerShown: false,
         sceneStyle: {
           backgroundColor: 'white'
         }
@@ -19,6 +20,7 @@ const DrawerLayout = () => {
       <Drawer.Screen
         name="(tabs)" // This is the name of the page and must match the url from root
         options={{
+          headerShown: false,
           drawerLabel: 'Tabs + Stack',
           title: 'Tabs + Stack',
           drawerIcon: ({ color, size }) => (

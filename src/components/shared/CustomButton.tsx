@@ -2,7 +2,7 @@ import { Pressable, PressableProps, Text } from 'react-native';
 
 interface Props extends PressableProps {
     children: string;
-    color: 'primary' | 'secondary' | 'sec-100' | 'sec-200' | 'tertiary';
+    color?: 'primary' | 'secondary' | 'sec-100' | 'sec-200' | 'tertiary';
     variant?: 'contained' | 'text-only';
     className?: string;
 }

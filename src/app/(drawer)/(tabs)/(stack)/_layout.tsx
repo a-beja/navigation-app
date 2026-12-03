@@ -1,6 +1,20 @@
-import { Stack } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
+import { router, Stack, useNavigation } from 'expo-router';
+import { DrawerActions } from 'expo-router/build/react-navigation/index.js';
 
 const StackLayout = () => {
+ 
+  const navigation = useNavigation();
+
+  const onHeaderLeftClick = (canGoBack?: boolean) => {
+    if(canGoBack){
+      router.back();
+      return;
+    }
+    navigation.dispatch(DrawerActions.toggleDrawer());
+  }
+
+
   return (
     <Stack
         screenOptions={{
@@ -11,8 +25,14 @@ const StackLayout = () => {
           headerTitleAlign: 'center',
           contentStyle: {
             backgroundColor: 'white',
-          }
-
+          },
+          headerLeft: ({ tintColor, canGoBack }) => (
+            <Ionicons 
+              name={ canGoBack ? 'arrow-back-outline' : 'menu'}
+              size={ 20 } 
+              onPress={ () => onHeaderLeftClick(canGoBack) } 
+            />
+          ),
         }}
     >
       <Stack.Screen 
