@@ -23,7 +23,11 @@ const StackLayout = () => {
             backgroundColor: 'white',
           },
           headerLeft: ({ tintColor, canGoBack }) => (
-            <Ionicons name="menu" size={ 20 } onPress={ onHeaderLeftClick } />
+            <Ionicons 
+              name={ canGoBack ? 'arrow-back-outline' : 'menu'}
+              size={ 20 } 
+              onPress={ onHeaderLeftClick } 
+            />
           ),
         }}
     >
